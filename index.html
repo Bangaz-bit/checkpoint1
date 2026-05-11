@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkpoint 1 – Plan & Orientation | Year 9 English Narrative</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1510;
+    --parchment: #f5eedf;
+    --parchment-dark: #e8ddc8;
+    --forest: #2d5016;
+    --forest-mid: #3d6b20;
+    --forest-light: #5a8f35;
+    --gold: #b8860b;
+    --gold-light: #d4a017;
+    --rose: #7a2d2d;
+    --mist: #8fa89e;
+    --accent: #4a7c59;
+    --shadow: rgba(26,21,16,0.18);
+  }
+
+- { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+background-color: #1a1510;
+background-image:
+radial-gradient(ellipse at 20% 10%, rgba(45,80,22,0.25) 0%, transparent 50%),
+radial-gradient(ellipse at 80% 90%, rgba(122,45,45,0.15) 0%, transparent 50%);
+font-family: ‘Source Sans 3’, sans-serif;
+color: var(–ink);
+min-height: 100vh;
+padding: 2rem 1rem 4rem;
+}
+
+.page-wrap {
+max-width: 860px;
+margin: 0 auto;
+}
+
+/* HEADER */
+.header {
+text-align: center;
+padding: 2.5rem 2rem 2rem;
+background: var(–parchment);
+background-image: url(“data:image/svg+xml,%3Csvg width=‘100’ height=‘100’ xmlns=‘http://www.w3.org/2000/svg’%3E%3Cfilter id=‘n’%3E%3CfeTurbulence type=‘fractalNoise’ baseFrequency=‘0.9’ numOctaves=‘4’ stitchTiles=‘stitch’/%3E%3C/filter%3E%3Crect width=‘100%25’ height=‘100%25’ filter=‘url(%23n)’ opacity=‘0.04’/%3E%3C/svg%3E”);
+border: 3px solid var(–gold);
+border-radius: 4px;
+position: relative;
+overflow: hidden;
+margin-bottom: 1.5rem;
+}
+
+.header::before {
+content: ‘’;
+position: absolute; inset: 6px;
+border: 1px solid rgba(184,134,11,0.35);
+border-radius: 2px;
+pointer-events: none;
+}
+
+.school-label {
+font-family: ‘Source Sans 3’, sans-serif;
+font-weight: 300;
+font-size: 0.72rem;
+letter-spacing: 0.25em;
+text-transform: uppercase;
+color: var(–mist);
+margin-bottom: 0.5rem;
+}
+
+.header h1 {
+font-family: ‘Cinzel’, serif;
+font-size: clamp(1.4rem, 4vw, 2.1rem);
+font-weight: 700;
+color: var(–forest);
+line-height: 1.2;
+margin-bottom: 0.3rem;
+}
+
+.header .subtitle {
+font-family: ‘Lora’, serif;
+font-style: italic;
+color: var(–gold);
+font-size: 1rem;
+margin-bottom: 0.8rem;
+}
+
+.week-badge {
+display: inline-block;
+background: var(–forest);
+color: var(–parchment);
+font-family: ‘Cinzel’, serif;
+font-size: 0.75rem;
+letter-spacing: 0.1em;
+padding: 0.3rem 1rem;
+border-radius: 2px;
+}
+
+/* SECTION CARDS */
+.card {
+background: var(–parchment);
+border: 2px solid var(–gold);
+border-radius: 4px;
+padding: 1.6rem 1.8rem;
+margin-bottom: 1.4rem;
+position: relative;
+}
+
+.card-header {
+display: flex;
+align-items: center;
+gap: 0.8rem;
+margin-bottom: 1.2rem;
+padding-bottom: 0.8rem;
+border-bottom: 1px solid var(–parchment-dark);
+}
+
+.step-num {
+width: 36px; height: 36px;
+background: var(–forest);
+color: var(–parchment);
+border-radius: 50%;
+display: flex; align-items: center; justify-content: center;
+font-family: ‘Cinzel’, serif;
+font-weight: 700;
+font-size: 0.9rem;
+flex-shrink: 0;
+}
+
+.card-title {
+font-family: ‘Cinzel’, serif;
+font-size: 1.05rem;
+font-weight: 600;
+color: var(–forest);
+}
+
+.card-title span {
+display: block;
+font-family: ‘Source Sans 3’, sans-serif;
+font-size: 0.78rem;
+font-weight: 300;
+color: var(–mist);
+letter-spacing: 0.05em;
+text-transform: uppercase;
+margin-top: 0.1rem;
+}
+
+/* CRITERIA TAGS */
+.criteria-tags {
+display: flex;
+flex-wrap: wrap;
+gap: 0.4rem;
+margin-bottom: 1rem;
+}
+
+.tag {
+font-size: 0.68rem;
+font-weight: 600;
+letter-spacing: 0.08em;
+text-transform: uppercase;
+padding: 0.2rem 0.6rem;
+border-radius: 20px;
+border: 1.5px solid;
+}
+.tag-ideas { border-color: var(–forest-mid); color: var(–forest-mid); background: rgba(61,107,32,0.08); }
+.tag-structure { border-color: var(–rose); color: var(–rose); background: rgba(122,45,45,0.08); }
+.tag-language { border-color: var(–gold); color: var(–gold); background: rgba(184,134,11,0.08); }
+.tag-theme { border-color: var(–mist); color: #5a7a72; background: rgba(143,168,158,0.1); }
+
+/* CHOICE GRID */
+.choice-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 0.8rem;
+margin: 0.8rem 0 1rem;
+}
+
+.choice-card {
+border: 2px solid var(–parchment-dark);
+border-radius: 4px;
+padding: 0.9rem 1rem;
+cursor: pointer;
+transition: all 0.2s;
+background: white;
+}
+
+.choice-card:hover {
+border-color: var(–forest-light);
+background: rgba(90,143,53,0.05);
+}
+
+.choice-card.selected {
+border-color: var(–forest);
+background: rgba(45,80,22,0.07);
+}
+
+.choice-card input[type=“radio”],
+.choice-card input[type=“checkbox”] {
+display: none;
+}
+
+.choice-card .choice-title {
+font-family: ‘Cinzel’, serif;
+font-size: 0.82rem;
+font-weight: 600;
+color: var(–forest);
+margin-bottom: 0.3rem;
+display: flex;
+align-items: center;
+gap: 0.4rem;
+}
+
+.choice-dot {
+width: 12px; height: 12px;
+border: 2px solid var(–forest);
+border-radius: 50%;
+flex-shrink: 0;
+transition: background 0.2s;
+}
+
+.choice-card.selected .choice-dot {
+background: var(–forest);
+}
+
+.choice-card p {
+font-size: 0.8rem;
+color: #555;
+line-height: 1.45;
+}
+
+/* PLANNING BOXES */
+.plan-row {
+margin-bottom: 1rem;
+}
+
+.plan-label {
+font-family: ‘Cinzel’, serif;
+font-size: 0.78rem;
+font-weight: 600;
+color: var(–forest);
+letter-spacing: 0.05em;
+margin-bottom: 0.3rem;
+display: flex;
+align-items: center;
+gap: 0.4rem;
+}
+
+.plan-label .hint {
+font-family: ‘Source Sans 3’, sans-serif;
+font-weight: 300;
+font-style: italic;
+color: var(–mist);
+font-size: 0.73rem;
+letter-spacing: 0;
+}
+
+textarea, input[type=“text”] {
+width: 100%;
+border: 1.5px solid var(–parchment-dark);
+border-radius: 3px;
+padding: 0.6rem 0.8rem;
+font-family: ‘Lora’, serif;
+font-size: 0.9rem;
+color: var(–ink);
+background: #fff;
+resize: vertical;
+transition: border-color 0.2s;
+line-height: 1.6;
+}
+
+textarea:focus, input[type=“text”]:focus {
+outline: none;
+border-color: var(–forest-light);
+}
+
+textarea { min-height: 70px; }
+
+/* NARRATIVE STRUCTURE */
+.structure-stages {
+display: grid;
+grid-template-columns: repeat(5, 1fr);
+gap: 0.4rem;
+margin: 0.8rem 0;
+}
+
+@media (max-width: 600px) {
+.structure-stages { grid-template-columns: 1fr 1fr; }
+}
+
+.stage-box {
+border: 1.5px solid var(–parchment-dark);
+border-radius: 4px;
+padding: 0.6rem 0.5rem;
+text-align: center;
+background: white;
+cursor: pointer;
+transition: all 0.2s;
+}
+
+.stage-box:hover { border-color: var(–forest-light); }
+.stage-box.active { border-color: var(–gold); background: rgba(184,134,11,0.06); }
+
+.stage-emoji { font-size: 1.2rem; display: block; margin-bottom: 0.2rem; }
+.stage-name { font-family: ‘Cinzel’, serif; font-size: 0.62rem; font-weight: 600; color: var(–forest); display: block; }
+.stage-note { font-size: 0.65rem; color: #888; margin-top: 0.2rem; display: block; }
+
+.stage-input-area {
+margin-top: 0.8rem;
+}
+
+/* EXEMPLAR CALLOUT */
+.exemplar {
+background: linear-gradient(135deg, rgba(45,80,22,0.07), rgba(90,143,53,0.05));
+border-left: 3px solid var(–forest-light);
+border-radius: 0 4px 4px 0;
+padding: 0.8rem 1rem;
+margin: 0.8rem 0;
+font-family: ‘Lora’, serif;
+font-size: 0.83rem;
+font-style: italic;
+color: #3a3a3a;
+line-height: 1.6;
+}
+
+.exemplar-label {
+font-family: ‘Source Sans 3’, sans-serif;
+font-style: normal;
+font-size: 0.65rem;
+font-weight: 600;
+text-transform: uppercase;
+letter-spacing: 0.1em;
+color: var(–forest-light);
+display: block;
+margin-bottom: 0.4rem;
+}
+
+/* TIPS BOX */
+.tips-box {
+background: rgba(122,45,45,0.05);
+border: 1.5px solid rgba(122,45,45,0.2);
+border-radius: 4px;
+padding: 0.8rem 1rem;
+margin: 0.8rem 0;
+}
+
+.tips-title {
+font-family: ‘Cinzel’, serif;
+font-size: 0.75rem;
+font-weight: 600;
+color: var(–rose);
+margin-bottom: 0.5rem;
+letter-spacing: 0.05em;
+}
+
+.tips-list {
+list-style: none;
+padding: 0;
+}
+
+.tips-list li {
+font-size: 0.82rem;
+color: #4a2020;
+padding: 0.2rem 0 0.2rem 1.2rem;
+position: relative;
+line-height: 1.5;
+}
+
+.tips-list li::before {
+content: ‘✦’;
+position: absolute;
+left: 0;
+color: var(–rose);
+font-size: 0.55rem;
+top: 0.35rem;
+}
+
+/* ORIENTATION SECTION */
+.orientation-parts {
+display: grid;
+gap: 0.8rem;
+}
+
+.orient-part {
+background: white;
+border: 1.5px solid var(–parchment-dark);
+border-radius: 4px;
+padding: 1rem;
+}
+
+.orient-part-title {
+font-family: ‘Cinzel’, serif;
+font-size: 0.8rem;
+font-weight: 600;
+color: var(–gold);
+margin-bottom: 0.6rem;
+}
+
+.orient-part-desc {
+font-size: 0.8rem;
+color: #666;
+margin-bottom: 0.6rem;
+line-height: 1.5;
+}
+
+/* LITERARY DEVICES */
+.device-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+gap: 0.5rem;
+margin: 0.6rem 0;
+}
+
+.device-item {
+background: white;
+border: 1.5px solid var(–parchment-dark);
+border-radius: 4px;
+padding: 0.5rem 0.7rem;
+cursor: pointer;
+transition: all 0.15s;
+}
+
+.device-item:hover { border-color: var(–gold); }
+.device-item.checked { border-color: var(–gold); background: rgba(184,134,11,0.06); }
+
+.device-name {
+font-family: ‘Cinzel’, serif;
+font-size: 0.72rem;
+font-weight: 600;
+color: var(–forest);
+}
+
+.device-example {
+font-size: 0.7rem;
+font-style: italic;
+color: #777;
+margin-top: 0.15rem;
+line-height: 1.3;
+}
+
+.device-plan {
+margin-top: 0.4rem;
+}
+
+.device-plan input {
+font-size: 0.78rem;
+padding: 0.3rem 0.5rem;
+}
+
+/* CHECKLIST */
+.checklist {
+list-style: none;
+padding: 0;
+}
+
+.checklist li {
+display: flex;
+align-items: flex-start;
+gap: 0.6rem;
+padding: 0.45rem 0;
+border-bottom: 1px solid var(–parchment-dark);
+font-size: 0.85rem;
+line-height: 1.4;
+}
+
+.checklist li:last-child { border-bottom: none; }
+
+.checklist input[type=“checkbox”] {
+width: 18px; height: 18px;
+accent-color: var(–forest);
+flex-shrink: 0;
+margin-top: 1px;
+cursor: pointer;
+}
+
+.check-label { cursor: pointer; }
+.check-sub { font-size: 0.73rem; color: #888; display: block; margin-top: 0.1rem; }
+
+/* SAVE BUTTON */
+.save-bar {
+text-align: center;
+padding: 1rem;
+margin-top: 0.5rem;
+}
+
+.btn-save {
+background: var(–forest);
+color: var(–parchment);
+border: none;
+font-family: ‘Cinzel’, serif;
+font-size: 0.85rem;
+letter-spacing: 0.08em;
+padding: 0.7rem 2rem;
+border-radius: 3px;
+cursor: pointer;
+transition: background 0.2s;
+}
+
+.btn-save:hover { background: var(–forest-mid); }
+
+.btn-copy {
+background: var(–gold);
+color: #fff;
+border: none;
+font-family: ‘Cinzel’, serif;
+font-size: 0.85rem;
+letter-spacing: 0.08em;
+padding: 0.7rem 1.5rem;
+border-radius: 3px;
+cursor: pointer;
+margin-left: 0.8rem;
+transition: background 0.2s;
+}
+
+.btn-copy:hover { background: var(–gold-light); }
+
+.btn-print {
+background: transparent;
+color: var(–mist);
+border: 1.5px solid var(–mist);
+font-family: ‘Cinzel’, serif;
+font-size: 0.85rem;
+letter-spacing: 0.08em;
+padding: 0.7rem 1.5rem;
+border-radius: 3px;
+cursor: pointer;
+margin-left: 0.8rem;
+transition: all 0.2s;
+}
+
+.btn-print:hover { color: var(–parchment); border-color: var(–parchment); }
+
+/* WORD COUNT */
+.word-tracker {
+display: flex;
+align-items: center;
+gap: 0.8rem;
+margin-top: 0.5rem;
+flex-wrap: wrap;
+}
+
+.word-count-bar {
+flex: 1;
+height: 6px;
+background: var(–parchment-dark);
+border-radius: 3px;
+overflow: hidden;
+min-width: 100px;
+}
+
+.word-count-fill {
+height: 100%;
+background: var(–forest-light);
+border-radius: 3px;
+transition: width 0.3s;
+}
+
+.word-count-text {
+font-size: 0.75rem;
+color: #888;
+white-space: nowrap;
+}
+
+/* THEME CHECKBOXES */
+.theme-chips {
+display: flex;
+flex-wrap: wrap;
+gap: 0.5rem;
+margin: 0.5rem 0;
+}
+
+.theme-chip {
+display: inline-flex;
+align-items: center;
+gap: 0.4rem;
+padding: 0.3rem 0.7rem;
+border: 1.5px solid var(–parchment-dark);
+border-radius: 20px;
+font-size: 0.78rem;
+cursor: pointer;
+background: white;
+transition: all 0.15s;
+}
+
+.theme-chip:hover { border-color: var(–forest-light); }
+.theme-chip.active { border-color: var(–forest); background: rgba(45,80,22,0.07); color: var(–forest); font-weight: 600; }
+
+.theme-chip input { display: none; }
+
+/* DIVIDER */
+.divider {
+text-align: center;
+margin: 0.5rem 0;
+position: relative;
+color: var(–gold);
+font-size: 0.8rem;
+letter-spacing: 0.3em;
+}
+
+/* AUTOSAVE NOTICE */
+.autosave {
+font-size: 0.7rem;
+color: var(–forest-light);
+text-align: center;
+margin-top: 0.3rem;
+opacity: 0;
+transition: opacity 0.5s;
+}
+
+.autosave.show { opacity: 1; }
+
+@media print {
+body { background: white; padding: 0; }
+.btn-save, .btn-print, .save-bar { display: none; }
+.card { break-inside: avoid; }
+}
+</style>
+
+</head>
+<body>
+<div class="page-wrap">
+
+  <!-- HEADER -->
+
+  <div class="header">
+    <p class="school-label">Year 9 English · Unit 2 · Narrative Assessment</p>
+    <h1>Checkpoint 1 Planning Guide</h1>
+    <p class="subtitle">Magic, Treachery and Intrigue — Narrative Assessment</p>
+    <span class="week-badge">⊕ Due: Week 4 Friday</span>
+  </div>
+
+  <!-- WHAT YOU NEED TO SUBMIT -->
+
+  <div class="card">
+    <div class="card-header">
+      <div class="step-num">!</div>
+      <div class="card-title">What You Submit This Week
+        <span>Checkpoint 1 — Plan & Orientation</span>
+      </div>
+    </div>
+    <ul class="checklist">
+      <li>
+        <input type="checkbox" id="c0a">
+        <label class="check-label" for="c0a">
+          A <strong>story plan</strong> — prompt choice, setting, characters, narrative structure, themes & devices
+          <span class="check-sub">Use this guide to fill yours in</span>
+        </label>
+      </li>
+      <li>
+        <input type="checkbox" id="c0b">
+        <label class="check-label" for="c0b">
+          An <strong>orientation draft</strong> — your story's opening (introduces world, character, mood)
+          <span class="check-sub">100–150 words, handwritten or digital draft</span>
+        </label>
+      </li>
+    </ul>
+  </div>
+
+  <!-- STEP 1: PROMPT -->
+
+  <div class="card">
+    <div class="card-header">
+      <div class="step-num">1</div>
+      <div class="card-title">Choose Your Story Prompt
+        <span>Developing Ideas · Criterion 1</span>
+      </div>
+    </div>
+    <div class="criteria-tags">
+      <span class="tag tag-ideas">Criterion 1: Ideas</span>
+      <span class="tag tag-theme">Themes</span>
+    </div>
+    <p style="font-size:0.83rem; color:#555; margin-bottom:0.8rem; line-height:1.5;">Your story must fit logically in the world of <em>Akarnae</em> — same settings, characters, magic rules. Pick one prompt below:</p>
+
+```
+<div class="choice-grid">
+  <label class="choice-card" id="prompt-a">
+    <input type="radio" name="prompt" value="secrets">
+    <div class="choice-title"><span class="choice-dot"></span>Uncovering Secrets</div>
+    <p>Reveal a hidden truth in the world of Akarnae — a secret about the school, the magic system, or a character.</p>
+  </label>
+  <label class="choice-card" id="prompt-b">
+    <input type="radio" name="prompt" value="backstory">
+    <div class="choice-title"><span class="choice-dot"></span>Character Backstory</div>
+    <p>Explore a character's past before the events of Akarnae — what shaped them?</p>
+  </label>
+  <label class="choice-card" id="prompt-c">
+    <input type="radio" name="prompt" value="threat">
+    <div class="choice-title"><span class="choice-dot"></span>A New Threat</div>
+    <p>Introduce a new challenge or danger in Medora — a creature, faction, curse, or event.</p>
+  </label>
+</div>
+
+<div class="exemplar">
+  <span class="exemplar-label">✦ Model Example</span>
+  A student choosing <strong>Uncovering Secrets</strong> might write: a minor character discovers a locked room beneath Akarnae that contains records of students who vanished — and finds their own name already written inside. This fits the world logically, introduces mystery, and gives the story immediate stakes.
+</div>
+
+<div class="plan-row" style="margin-top:0.8rem;">
+  <div class="plan-label">My prompt choice & why it suits my idea: <span class="hint">(2–3 sentences)</span></div>
+  <textarea id="prompt-reason" placeholder="I chose [prompt] because…"></textarea>
+</div>
+```
+
+  </div>
+
+  <!-- STEP 2: WORLD & CHARACTERS -->
+
+  <div class="card">
+    <div class="card-header">
+      <div class="step-num">2</div>
+      <div class="card-title">Setting, Characters & Core Idea
+        <span>Developing Ideas · Criterion 1</span>
+      </div>
+    </div>
+    <div class="criteria-tags">
+      <span class="tag tag-ideas">Criterion 1: Ideas</span>
+      <span class="tag tag-language">Language & Style</span>
+    </div>
+
+```
+<div class="orientation-parts">
+  <div class="orient-part">
+    <div class="orient-part-title">📍 Setting</div>
+    <div class="orient-part-desc">Where does your story take place? Use recognisable Akarnae locations (e.g. Akarnae Academy, Medora, the LokiStar forest) or introduce a new location that fits the world.</div>
+    <input type="text" id="setting" placeholder="e.g. The restricted wing of Akarnae library, during a midnight storm…">
+  </div>
+
+  <div class="orient-part">
+    <div class="orient-part-title">👤 Main Character(s)</div>
+    <div class="orient-part-desc">Who is your protagonist? You can use an existing character or create a new one that fits Medora. What do they want? What do they fear?</div>
+    <textarea id="characters" placeholder="Character name: [name]&#10;They want: ___&#10;They fear: ___&#10;Connection to Akarnae world: ___" style="min-height:90px;"></textarea>
+  </div>
+
+  <div class="orient-part">
+    <div class="orient-part-title">💡 Core Story Idea</div>
+    <div class="orient-part-desc">Summarise your story in 1–2 sentences. What happens, and why does it matter?</div>
+    <textarea id="core-idea" placeholder="My story is about [character] who [event/discovery], which leads to [consequence]…" style="min-height:60px;"></textarea>
+  </div>
+</div>
+
+<div class="exemplar">
+  <span class="exemplar-label">✦ Model Example</span>
+  Setting: <strong>The restricted archive beneath Akarnae Academy, just before dawn.</strong> Character: <strong>Soren</strong> — a scholarship student who wants to prove he belongs, but fears he was admitted by mistake. Core idea: Soren breaks into the archive to find evidence he deserves his place, but instead uncovers a list of students erased from Akarnae's records — and realises someone is still removing people.
+</div>
+```
+
+  </div>
+
+  <!-- STEP 3: NARRATIVE STRUCTURE -->
+
+  <div class="card">
+    <div class="card-header">
+      <div class="step-num">3</div>
+      <div class="card-title">Narrative Structure Plan
+        <span>Text Structure · Criterion 2</span>
+      </div>
+    </div>
+    <div class="criteria-tags">
+      <span class="tag tag-structure">Criterion 2: Structure</span>
+    </div>
+
+```
+<p style="font-size:0.82rem; color:#555; margin-bottom:0.8rem;">Click each story stage to plan what happens at that point. Your whole story is 600–800 words, so each stage needs to be focused.</p>
+
+<div class="structure-stages">
+  <div class="stage-box active" onclick="toggleStage(this, 'orient-plan')">
+    <span class="stage-emoji">🌅</span>
+    <span class="stage-name">Orientation</span>
+    <span class="stage-note">Set the scene & character</span>
+  </div>
+  <div class="stage-box" onclick="toggleStage(this, 'comp-plan')">
+    <span class="stage-emoji">⚡</span>
+    <span class="stage-name">Complication</span>
+    <span class="stage-note">Problem / disruption</span>
+  </div>
+  <div class="stage-box" onclick="toggleStage(this, 'climax-plan')">
+    <span class="stage-emoji">🔥</span>
+    <span class="stage-name">Climax</span>
+    <span class="stage-note">Peak tension / decision</span>
+  </div>
+  <div class="stage-box" onclick="toggleStage(this, 'fall-plan')">
+    <span class="stage-emoji">🍃</span>
+    <span class="stage-name">Falling Action</span>
+    <span class="stage-note">Aftermath</span>
+  </div>
+  <div class="stage-box" onclick="toggleStage(this, 'res-plan')">
+    <span class="stage-emoji">🌟</span>
+    <span class="stage-name">Resolution</span>
+    <span class="stage-note">New normal / ending</span>
+  </div>
+</div>
+
+<div class="stage-input-area">
+  <div id="orient-plan" class="plan-row">
+    <div class="plan-label">🌅 Orientation — What happens? <span class="hint">Who, where, what mood — ~100 words in final story</span></div>
+    <textarea placeholder="My story opens with [character] in [setting]. The mood is [tense/mysterious/hopeful]. The reader learns…"></textarea>
+    <div class="tips-box">
+      <div class="tips-title">✦ A-Grade Orientation Tips</div>
+      <ul class="tips-list">
+        <li>Start <em>in media res</em> (in the middle of action or tension) rather than "It was a dark and stormy night…"</li>
+        <li>Establish the world quickly — drop Akarnae-specific details (magic, Medora, the Academy) naturally into action/dialogue</li>
+        <li>Show character personality through a specific action or thought, not description</li>
+        <li>End your orientation paragraph with a hook — a question, image, or moment of tension</li>
+      </ul>
+    </div>
+    <div class="exemplar">
+      <span class="exemplar-label">✦ Model Orientation Opening</span>
+      The lock shouldn't have opened. Soren pulled his hand back, staring at the iron door as it swung inward on its own — as if Akarnae itself had decided to let him through. Cold air breathed out from the dark below, carrying the smell of old parchment and something sharper, like lightning before it strikes. He told himself he was only looking. He told himself he'd be back in his dormitory before anyone noticed he was gone. He took the first step down anyway.
+      <br><br><em>Notice: starts with a short punchy sentence, establishes mystery immediately, uses sensory imagery, shows character through action not description, ends on a hook.</em>
+    </div>
+  </div>
+
+  <div id="comp-plan" class="plan-row" style="display:none;">
+    <div class="plan-label">⚡ Complication — What goes wrong or changes? <span class="hint">The central problem</span></div>
+    <textarea placeholder="The complication is when [event]. This creates conflict because…"></textarea>
+  </div>
+
+  <div id="climax-plan" class="plan-row" style="display:none;">
+    <div class="plan-label">🔥 Climax — The biggest moment of tension or decision</div>
+    <textarea placeholder="At the climax, [character] must choose between [option A] and [option B]. The stakes are…"></textarea>
+  </div>
+
+  <div id="fall-plan" class="plan-row" style="display:none;">
+    <div class="plan-label">🍃 Falling Action — What happens immediately after the climax?</div>
+    <textarea placeholder="After [climax event], [character] discovers/feels/does…"></textarea>
+  </div>
+
+  <div id="res-plan" class="plan-row" style="display:none;">
+    <div class="plan-label">🌟 Resolution — How is the world/character different now?</div>
+    <textarea placeholder="By the end, [character] has changed because… The world of Akarnae is now…"></textarea>
+  </div>
+</div>
+
+<!-- ALTERNATIVE TEXT FORMAT -->
+<div style="margin-top:1rem; padding-top:1rem; border-top: 1px solid var(--parchment-dark);">
+  <div class="plan-label">📜 Required: Alternative Text Format <span class="hint">At least one must appear in your story</span></div>
+  <div class="choice-grid" style="margin-top:0.5rem;">
+    <label class="choice-card" id="alt-a">
+      <input type="radio" name="alttext" value="spell">
+      <div class="choice-title"><span class="choice-dot"></span>A Spell</div>
+      <p>Written incantation or magic words in your story</p>
+    </label>
+    <label class="choice-card" id="alt-b">
+      <input type="radio" name="alttext" value="prophecy">
+      <div class="choice-title"><span class="choice-dot"></span>Prophecy / Poem</div>
+      <p>Verse that hints at the story's meaning</p>
+    </label>
+    <label class="choice-card" id="alt-c">
+      <input type="radio" name="alttext" value="letter">
+      <div class="choice-title"><span class="choice-dot"></span>Letter / Journal</div>
+      <p>A written document from a character</p>
+    </label>
+    <label class="choice-card" id="alt-d">
+      <input type="radio" name="alttext" value="notice">
+      <div class="choice-title"><span class="choice-dot"></span>Notice / Map</div>
+      <p>A notice board post, map, or official document</p>
+    </label>
+  </div>
+  <div class="plan-row" style="margin-top:0.6rem;">
+    <div class="plan-label">Describe what your alternative text will say / show: <span class="hint">(brief notes)</span></div>
+    <textarea placeholder="e.g. A prophecy written in my grandmother's handwriting that reads…" style="min-height:60px;"></textarea>
+  </div>
+  <div class="exemplar">
+    <span class="exemplar-label">✦ Model Example</span>
+    A student using a <strong>journal entry</strong> might include a torn page found inside the archive: <em>"Day 47. They know I found it. I won't write the name here — but if you're reading this, you're already in danger. Don't trust the third-floor records. Don't trust anyone who tells you the list doesn't exist."</em> — creates immediate tension, feels authentic to the world, and advances the plot without slowing the narrative.
+  </div>
+</div>
+```
+
+  </div>
+
+  <!-- STEP 4: THEMES & LITERARY DEVICES -->
+
+  <div class="card">
+    <div class="card-header">
+      <div class="step-num">4</div>
+      <div class="card-title">Themes & Literary Devices
+        <span>Criterion 3 — must be planned, not accidental</span>
+      </div>
+    </div>
+    <div class="criteria-tags">
+      <span class="tag tag-theme">Criterion 3: Themes</span>
+      <span class="tag tag-language">Language Devices</span>
+    </div>
+
+```
+<div class="plan-label" style="margin-bottom:0.5rem;">Select the themes your story will explore:</div>
+<div class="theme-chips">
+  <label class="theme-chip" id="t1"><input type="checkbox"> Friendship & Loyalty</label>
+  <label class="theme-chip" id="t2"><input type="checkbox"> Identity & Self-Discovery</label>
+  <label class="theme-chip" id="t3"><input type="checkbox"> Magic & the Unknown</label>
+  <label class="theme-chip" id="t4"><input type="checkbox"> Conflict & Rivalry</label>
+  <label class="theme-chip" id="t5"><input type="checkbox"> Power & Responsibility</label>
+  <label class="theme-chip" id="t6"><input type="checkbox"> Legacy & Heritage</label>
+</div>
+
+<div class="plan-row" style="margin-top:0.8rem;">
+  <div class="plan-label">How will you show your theme through action/dialogue — not just explain it? <span class="hint">(Show, don't tell)</span></div>
+  <textarea placeholder="e.g. Instead of saying 'Raina felt responsible', I will show her physically stepping toward the forest even though she's afraid…"></textarea>
+</div>
+
+<div style="margin-top:1rem;">
+  <div class="plan-label" style="margin-bottom:0.6rem;">Literary devices you plan to use — tick and write your example:</div>
+  <div class="device-grid">
+    <div class="device-item" onclick="toggleDevice(this)">
+      <div class="device-name">Metaphor</div>
+      <div class="device-example">"The forest was a living wound"</div>
+      <div class="device-plan"><input type="text" placeholder="My metaphor…" onclick="event.stopPropagation()"></div>
+    </div>
+    <div class="device-item" onclick="toggleDevice(this)">
+      <div class="device-name">Simile</div>
+      <div class="device-example">"Visions crashed like waves"</div>
+      <div class="device-plan"><input type="text" placeholder="My simile…" onclick="event.stopPropagation()"></div>
+    </div>
+    <div class="device-item" onclick="toggleDevice(this)">
+      <div class="device-name">Personification</div>
+      <div class="device-example">"The forest breathed"</div>
+      <div class="device-plan"><input type="text" placeholder="My example…" onclick="event.stopPropagation()"></div>
+    </div>
+    <div class="device-item" onclick="toggleDevice(this)">
+      <div class="device-name">Imagery</div>
+      <div class="device-example">"Petals unfolded in spirals against the stone"</div>
+      <div class="device-plan"><input type="text" placeholder="My image…" onclick="event.stopPropagation()"></div>
+    </div>
+    <div class="device-item" onclick="toggleDevice(this)">
+      <div class="device-name">Symbolism</div>
+      <div class="device-example">The tattoo = guardian duty</div>
+      <div class="device-plan"><input type="text" placeholder="My symbol…" onclick="event.stopPropagation()"></div>
+    </div>
+    <div class="device-item" onclick="toggleDevice(this)">
+      <div class="device-name">Alliteration</div>
+      <div class="device-example">"wild, whispering wildwood"</div>
+      <div class="device-plan"><input type="text" placeholder="My phrase…" onclick="event.stopPropagation()"></div>
+    </div>
+  </div>
+</div>
+```
+
+  </div>
+
+  <!-- STEP 5: ORIENTATION DRAFT -->
+
+  <div class="card">
+    <div class="card-header">
+      <div class="step-num">5</div>
+      <div class="card-title">Write Your Orientation Draft
+        <span>This is the writing you submit for Checkpoint 1</span>
+      </div>
+    </div>
+    <div class="criteria-tags">
+      <span class="tag tag-ideas">Ideas</span>
+      <span class="tag tag-structure">Structure</span>
+      <span class="tag tag-language">Language</span>
+    </div>
+
+```
+<div class="tips-box">
+  <div class="tips-title">✦ What must your orientation include?</div>
+  <ul class="tips-list">
+    <li><strong>Setting established</strong> — where and when, using sensory detail (magic world specific)</li>
+    <li><strong>Character introduced</strong> — shown through action, thought or dialogue (not described like a list)</li>
+    <li><strong>Mood/atmosphere</strong> — created through word choice and imagery</li>
+    <li><strong>Hook</strong> — end with something that makes the reader want to continue</li>
+    <li><strong>Third person</strong> — unless you have teacher approval for first person</li>
+    <li><strong>At least one literary device</strong> — placed naturally, not forced</li>
+  </ul>
+</div>
+
+<div class="plan-row">
+  <div class="plan-label">Your Orientation Draft: <span class="hint">(aim for ~100–150 words for Checkpoint 1)</span></div>
+  <textarea id="orientation-draft" rows="10" placeholder="Begin your story here…&#10;&#10;Tip: Try starting with action or a striking image rather than description. For example, begin with dialogue, a sound, a movement, or a moment of tension." style="min-height: 200px;" oninput="updateWordCount()"></textarea>
+  <div class="word-tracker">
+    <div class="word-count-text" id="wc-text">0 words</div>
+    <div class="word-count-bar"><div class="word-count-fill" id="wc-fill" style="width:0%"></div></div>
+    <div class="word-count-text">Target: 100–150 words</div>
+  </div>
+</div>
+
+<div class="exemplar" style="margin-top:0.8rem;">
+  <span class="exemplar-label">✦ What makes a strong orientation? (annotated model)</span>
+  <strong>"The lock shouldn't have opened."</strong> <em>[Short punchy opener — creates instant mystery]</em> Soren pulled his hand back, staring at the iron door as it swung inward on its own — as if Akarnae itself had decided to let him through. <em>[Personification establishes the magic world naturally]</em> Cold air breathed out from the dark below, carrying the smell of old parchment and something sharper, like lightning before it strikes. <em>[Sensory imagery — two senses, simile]</em> He told himself he was only looking. He told himself he'd be back before anyone noticed. He took the first step down anyway. <em>[Short sentences build rhythm + hook — ends on action not explanation]</em>
+</div>
+```
+
+  </div>
+
+  <!-- STEP 6: CHECKPOINT CHECKLIST -->
+
+  <div class="card">
+    <div class="card-header">
+      <div class="step-num">✓</div>
+      <div class="card-title">Checkpoint 1 Submission Checklist
+        <span>Tick everything before you hand in</span>
+      </div>
+    </div>
+
+```
+<ul class="checklist">
+  <li>
+    <input type="checkbox" id="cl1">
+    <label class="check-label" for="cl1">
+      I have chosen a story prompt and can explain how it fits the world of Akarnae
+      <span class="check-sub">Criterion 1 — Developing Ideas</span>
+    </label>
+  </li>
+  <li>
+    <input type="checkbox" id="cl2">
+    <label class="check-label" for="cl2">
+      I have identified my setting, main character(s), and core story idea
+      <span class="check-sub">Criterion 1 — Ideas & world-building</span>
+    </label>
+  </li>
+  <li>
+    <input type="checkbox" id="cl3">
+    <label class="check-label" for="cl3">
+      I have a clear 5-stage narrative structure plan (orientation → resolution)
+      <span class="check-sub">Criterion 2 — Text Structure</span>
+    </label>
+  </li>
+  <li>
+    <input type="checkbox" id="cl4">
+    <label class="check-label" for="cl4">
+      I have decided on my alternative text format (spell, prophecy, letter, notice, etc.)
+      <span class="check-sub">Criterion 2 — Required structural element</span>
+    </label>
+  </li>
+  <li>
+    <input type="checkbox" id="cl5">
+    <label class="check-label" for="cl5">
+      I have identified at least 2 themes and how I will show them (not just tell)
+      <span class="check-sub">Criterion 3 — Themes & Show Don't Tell</span>
+    </label>
+  </li>
+  <li>
+    <input type="checkbox" id="cl6">
+    <label class="check-label" for="cl6">
+      I have planned at least 3 literary devices with examples for my story
+      <span class="check-sub">Criterion 3 — Literary Devices</span>
+    </label>
+  </li>
+  <li>
+    <input type="checkbox" id="cl7">
+    <label class="check-label" for="cl7">
+      My orientation draft introduces setting, character, mood, and ends with a hook
+      <span class="check-sub">Criterion 1, 2, 4 — Ideas, Structure, Language</span>
+    </label>
+  </li>
+  <li>
+    <input type="checkbox" id="cl8">
+    <label class="check-label" for="cl8">
+      My orientation is written in third person (or I have teacher approval for first)
+      <span class="check-sub">Task condition</span>
+    </label>
+  </li>
+  <li>
+    <input type="checkbox" id="cl9">
+    <label class="check-label" for="cl9">
+      I have used at least one literary device in my orientation draft
+      <span class="check-sub">Criterion 3 & 4 — Language features</span>
+    </label>
+  </li>
+</ul>
+```
+
+  </div>
+
+  <!-- SAVE -->
+
+  <div class="save-bar">
+    <button class="btn-save" onclick="saveProgress()">⊕ Save My Progress</button>
+    <button class="btn-copy" onclick="openCopyModal()">📋 Copy All Answers</button>
+    <button class="btn-print" onclick="window.print()">Print / PDF</button>
+    <div class="autosave" id="autosave-msg">Progress saved ✓</div>
+  </div>
+
+</div>
+
+<!-- COPY MODAL -->
+
+<div id="copy-modal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.7); z-index:1000; align-items:center; justify-content:center; padding:1rem;">
+  <div style="background:var(--parchment); border:2px solid var(--gold); border-radius:6px; max-width:680px; width:100%; max-height:90vh; overflow:hidden; display:flex; flex-direction:column;">
+    <div style="padding:1.2rem 1.5rem 0.8rem; border-bottom:1px solid var(--parchment-dark); display:flex; justify-content:space-between; align-items:center;">
+      <div>
+        <div style="font-family:'Cinzel',serif; font-size:1rem; font-weight:600; color:var(--forest);">Copy Your Answers</div>
+        <div style="font-size:0.78rem; color:var(--mist); margin-top:0.2rem;">Select all the text below, copy it (Ctrl+C / Cmd+C), then paste into your Daymap submission.</div>
+      </div>
+      <button onclick="closeCopyModal()" style="background:none; border:none; font-size:1.4rem; cursor:pointer; color:#888; line-height:1;">×</button>
+    </div>
+    <div style="padding:1rem 1.5rem; overflow-y:auto; flex:1;">
+      <textarea id="copy-output" readonly style="width:100%; min-height:380px; font-family:'Source Sans 3',sans-serif; font-size:0.82rem; line-height:1.7; border:1.5px solid var(--parchment-dark); border-radius:4px; padding:0.8rem; background:#fff; color:var(--ink); resize:none;"></textarea>
+    </div>
+    <div style="padding:0.8rem 1.5rem 1.2rem; display:flex; gap:0.8rem; justify-content:center;">
+      <button onclick="copyToClipboard()" id="copy-btn" style="background:var(--forest); color:var(--parchment); border:none; font-family:'Cinzel',serif; font-size:0.82rem; letter-spacing:0.08em; padding:0.6rem 1.5rem; border-radius:3px; cursor:pointer;">Copy to Clipboard</button>
+      <button onclick="closeCopyModal()" style="background:transparent; color:var(--mist); border:1.5px solid var(--mist); font-family:'Cinzel',serif; font-size:0.82rem; padding:0.6rem 1.2rem; border-radius:3px; cursor:pointer;">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Radio & checkbox card selection
+  document.querySelectorAll('.choice-card input[type="radio"]').forEach(radio => {
+    radio.addEventListener('change', () => {
+      const name = radio.name;
+      document.querySelectorAll(`input[name="${name}"]`).forEach(r => {
+        r.closest('.choice-card').classList.remove('selected');
+      });
+      radio.closest('.choice-card').classList.add('selected');
+    });
+  });
+
+  // Theme chips
+  document.querySelectorAll('.theme-chip').forEach(chip => {
+    chip.addEventListener('click', () => chip.classList.toggle('active'));
+  });
+
+  // Stage toggle
+  const allStageInputs = ['orient-plan','comp-plan','climax-plan','fall-plan','res-plan'];
+  function toggleStage(box, id) {
+    document.querySelectorAll('.stage-box').forEach(b => b.classList.remove('active'));
+    box.classList.add('active');
+    allStageInputs.forEach(sid => {
+      document.getElementById(sid).style.display = sid === id ? 'block' : 'none';
+    });
+  }
+
+  // Device toggle
+  function toggleDevice(item) {
+    item.classList.toggle('checked');
+  }
+
+  // Word count
+  function updateWordCount() {
+    const text = document.getElementById('orientation-draft').value.trim();
+    const words = text ? text.split(/\s+/).length : 0;
+    document.getElementById('wc-text').textContent = words + ' word' + (words !== 1 ? 's' : '');
+    const pct = Math.min((words / 150) * 100, 100);
+    const fill = document.getElementById('wc-fill');
+    fill.style.width = pct + '%';
+    fill.style.background = words < 80 ? '#b8860b' : words <= 150 ? '#5a8f35' : '#7a2d2d';
+  }
+
+  // Save to localStorage
+  function saveProgress() {
+    const data = {
+      promptReason: document.getElementById('prompt-reason').value,
+      setting: document.getElementById('setting').value,
+      characters: document.getElementById('characters').value,
+      coreIdea: document.getElementById('core-idea').value,
+      orientDraft: document.getElementById('orientation-draft').value,
+    };
+    localStorage.setItem('checkpoint1_data', JSON.stringify(data));
+    const msg = document.getElementById('autosave-msg');
+    msg.classList.add('show');
+    setTimeout(() => msg.classList.remove('show'), 2500);
+  }
+
+  // Load saved data
+  function loadProgress() {
+    const saved = localStorage.getItem('checkpoint1_data');
+    if (!saved) return;
+    const data = JSON.parse(saved);
+    if (data.promptReason) document.getElementById('prompt-reason').value = data.promptReason;
+    if (data.setting) document.getElementById('setting').value = data.setting;
+    if (data.characters) document.getElementById('characters').value = data.characters;
+    if (data.coreIdea) document.getElementById('core-idea').value = data.coreIdea;
+    if (data.orientDraft) {
+      document.getElementById('orientation-draft').value = data.orientDraft;
+      updateWordCount();
+    }
+  }
+
+  loadProgress();
+
+  // Build and open copy modal
+  function openCopyModal() {
+    const lines = [];
+    const hr = '─'.repeat(50);
+
+    lines.push('CHECKPOINT 1 — PLAN & ORIENTATION');
+    lines.push('Year 9 English · Unit 2 · Magic, Treachery and Intrigue');
+    lines.push(hr);
+
+    // Prompt choice
+    const promptPicked = document.querySelector('input[name="prompt"]:checked');
+    lines.push('\n1. STORY PROMPT');
+    lines.push('Chosen prompt: ' + (promptPicked ? promptPicked.value.toUpperCase() : '(not selected)'));
+    lines.push('Reason: ' + (document.getElementById('prompt-reason').value.trim() || '(not answered)'));
+
+    // Setting & characters
+    lines.push('\n' + hr);
+    lines.push('2. SETTING, CHARACTERS & CORE IDEA');
+    lines.push('Setting: ' + (document.getElementById('setting').value.trim() || '(not answered)'));
+    lines.push('\nCharacters:\n' + (document.getElementById('characters').value.trim() || '(not answered)'));
+    lines.push('\nCore story idea:\n' + (document.getElementById('core-idea').value.trim() || '(not answered)'));
+
+    // Narrative structure — collect all textareas inside stage divs
+    lines.push('\n' + hr);
+    lines.push('3. NARRATIVE STRUCTURE PLAN');
+    const stageLabels = ['Orientation','Complication','Climax','Falling Action','Resolution'];
+    const stageIds = ['orient-plan','comp-plan','climax-plan','fall-plan','res-plan'];
+    stageIds.forEach((id, i) => {
+      const ta = document.querySelector('#' + id + ' textarea');
+      lines.push(stageLabels[i] + ': ' + (ta && ta.value.trim() ? ta.value.trim() : '(not answered)'));
+    });
+
+    // Alt text format
+    const altPicked = document.querySelector('input[name="alttext"]:checked');
+    lines.push('\nAlternative text format: ' + (altPicked ? altPicked.value.toUpperCase() : '(not selected)'));
+    // The textarea after the alttext radio section
+    const altTextarea = document.querySelector('#alt-d').closest('.choice-grid').nextElementSibling.querySelector('textarea');
+    lines.push('Description: ' + (altTextarea && altTextarea.value.trim() ? altTextarea.value.trim() : '(not answered)'));
+
+    // Themes
+    lines.push('\n' + hr);
+    lines.push('4. THEMES & LITERARY DEVICES');
+    const activeThemes = [...document.querySelectorAll('.theme-chip.active')].map(c => c.textContent.trim());
+    lines.push('Themes selected: ' + (activeThemes.length ? activeThemes.join(', ') : '(none selected)'));
+
+    // Show don't tell textarea
+    const sdtTA = document.querySelector('.theme-chips + .plan-row textarea');
+    lines.push('Show don\'t tell plan: ' + (sdtTA && sdtTA.value.trim() ? sdtTA.value.trim() : '(not answered)'));
+
+    // Literary devices
+    const devices = [...document.querySelectorAll('.device-item.checked')].map(d => {
+      const name = d.querySelector('.device-name').textContent;
+      const plan = d.querySelector('input').value.trim();
+      return name + (plan ? ': ' + plan : ' (no example written)');
+    });
+    lines.push('Literary devices planned:\n' + (devices.length ? devices.map(d => '  • ' + d).join('\n') : '  (none selected)'));
+
+    // Orientation draft
+    lines.push('\n' + hr);
+    lines.push('5. ORIENTATION DRAFT');
+    lines.push(document.getElementById('orientation-draft').value.trim() || '(not written yet)');
+
+    // Checklist
+    lines.push('\n' + hr);
+    lines.push('6. SUBMISSION CHECKLIST');
+    const checks = document.querySelectorAll('.checklist input[type="checkbox"]');
+    checks.forEach(cb => {
+      const label = cb.nextElementSibling.firstChild.textContent.trim();
+      lines.push((cb.checked ? '[✓]' : '[ ]') + ' ' + label);
+    });
+
+    lines.push('\n' + hr);
+    lines.push('Generated from Checkpoint 1 Planning Guide — Year 9 English · Unit 2');
+
+    document.getElementById('copy-output').value = lines.join('\n');
+    const modal = document.getElementById('copy-modal');
+    modal.style.display = 'flex';
+  }
+
+  function closeCopyModal() {
+    document.getElementById('copy-modal').style.display = 'none';
+  }
+
+  function copyToClipboard() {
+    const ta = document.getElementById('copy-output');
+    ta.select();
+    ta.setSelectionRange(0, 99999);
+    navigator.clipboard.writeText(ta.value).then(() => {
+      const btn = document.getElementById('copy-btn');
+      btn.textContent = 'Copied! ✓';
+      btn.style.background = '#3d6b20';
+      setTimeout(() => { btn.textContent = 'Copy to Clipboard'; btn.style.background = ''; }, 2500);
+    }).catch(() => {
+      // Fallback for older browsers
+      document.execCommand('copy');
+      document.getElementById('copy-btn').textContent = 'Copied! ✓';
+    });
+  }
+
+  // Close modal on backdrop click
+  document.getElementById('copy-modal').addEventListener('click', function(e) {
+    if (e.target === this) closeCopyModal();
+  });
+</script>
+
+</body>
+</html>
